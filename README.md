@@ -2,7 +2,7 @@
 
 A personal course syllabus for Java backend engineering and DevOps, from foundations to expert topics. Each subject is divided into lessons with detailed checklists of concepts to study independently.
 
-**[Open the course catalog](wiki/Home.md)** · **[Learning paths](wiki/Learning-Paths.md)** · **[Official references](wiki/Reference-Sources.md)**
+**[Open the Wiki](https://github.com/SABBAR-ZIYAD/skill-tracker/wiki)** · **[Learning paths](https://github.com/SABBAR-ZIYAD/skill-tracker/wiki/Learning-Paths)** · **[Source pages](wiki/Home.md)**
 
 ## Study format
 
@@ -26,9 +26,9 @@ Shared concepts have one owning page, linked from both learning paths. Full navi
 
 ## GitHub Wiki publication
 
-The editable source lives in `wiki/`, so it can be read and versioned in the main repository. The same pages can be published to the repository's [GitHub Wiki](https://github.com/SABBAR-ZIYAD/skill-tracker/wiki).
+The course is published in the repository's [GitHub Wiki](https://github.com/SABBAR-ZIYAD/skill-tracker/wiki), including its navigation sidebar. The editable source also lives in `wiki/`, so it can be read and versioned in the main repository.
 
-GitHub requires the first Wiki page to be created on its website before the separate wiki Git repository becomes available. Once initialized, publish with PowerShell:
+The Wiki is initialized. Publish subsequent source changes with PowerShell:
 
 ```powershell
 ./scripts/publish-wiki.ps1
