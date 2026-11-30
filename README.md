@@ -1,39 +1,43 @@
 # Backend and DevOps Knowledge Wiki
 
-A personal course syllabus for Java backend engineering and DevOps, from foundations to expert topics. Each subject is divided into lessons with detailed checklists of concepts to study independently.
+A structured learning syllabus for Java backend engineering and DevOps, from foundational concepts to advanced production topics.
 
-**[Open the Wiki](https://github.com/SABBAR-ZIYAD/skill-tracker/wiki)** · **[Learning paths](https://github.com/SABBAR-ZIYAD/skill-tracker/wiki/Learning-Paths)** · **[Source pages](wiki/Home.md)**
+## Start learning
 
-## Study format
+**[Open the GitHub Wiki](https://github.com/SABBAR-ZIYAD/skill-tracker/wiki)**
 
-- Each numbered section is a lesson; its checkboxes specify what to learn.
-- `[ ]` means not yet marked as studied; `[x]` means studied.
-- Foundation, Intermediate, Advanced, and Expert labels distinguish depth.
-- Mark existing knowledge directly; there is no requirement to repeat introductory material.
-- The content contains no assigned exercises, projects, assessments, or evidence requirements. Testing remains a technical subject in its own right.
+- [Learning paths](https://github.com/SABBAR-ZIYAD/skill-tracker/wiki/Learning-Paths)
+- [Complete subject catalog](https://github.com/SABBAR-ZIYAD/skill-tracker/wiki/Home)
+- [Source pages](wiki/Home.md)
 
 ## Subjects
 
-| Area | Contents |
+| Area | Topics |
 |---|---|
-| Foundations | Programming/OOP, Java language/library, algorithms, JVM/concurrency, Linux, networking, Git/build tools |
-| Backend | HTTP API design, SQL, Spring Core/Boot/MVC/Data JPA/Security, application security, testing, architecture |
-| Advanced backend | Caching, storage, scheduling, batch, reactive APIs, GraphQL, gRPC, SOAP, real-time APIs, messaging, distributed systems, Spring Cloud |
-| DevOps | Docker, CI/CD, Azure, Terraform/Ansible, Kubernetes/Helm, observability, DevSecOps, reliability, performance |
-| Reference | Java ecosystem, optional frontend awareness, official documentation |
+| Foundations | Programming, Java, algorithms, JVM, Linux, networking, Git, and build tools |
+| Backend | HTTP APIs, SQL, Spring, security, testing, and architecture |
+| Advanced backend | Caching, batch processing, GraphQL, gRPC, messaging, and distributed systems |
+| DevOps | Docker, CI/CD, Azure, infrastructure as code, Kubernetes, observability, and reliability |
 
-Shared concepts have one owning page, linked from both learning paths. Full navigation is in [Home](wiki/Home.md) and the [sidebar index](wiki/_Sidebar.md).
+Each numbered section is a lesson with a simple study checklist. The syllabus contains no assigned exercises, assessments, or project logs.
 
-## GitHub Wiki publication
+## Repository structure
 
-The course is published in the repository's [GitHub Wiki](https://github.com/SABBAR-ZIYAD/skill-tracker/wiki), including its navigation sidebar. The editable source also lives in `wiki/`, so it can be read and versioned in the main repository.
+- `wiki/` contains the versioned source for every Wiki page.
+- `scripts/publish-wiki.ps1` synchronizes the source with GitHub Wiki.
 
-The Wiki is initialized. Publish subsequent source changes with PowerShell:
+## Maintaining the Wiki
+
+The native GitHub Wiki and the source directory are synchronized separately. Before editing, import any checkbox changes made on GitHub:
+
+```powershell
+./scripts/publish-wiki.ps1 -Import
+```
+
+After updating the source pages, publish them with:
 
 ```powershell
 ./scripts/publish-wiki.ps1
 ```
 
-The publisher uses GitHub CLI (`gh`) for authentication/repository checks and Git for GitHub's separate wiki repository. It converts local `.md` links into native Wiki page links, includes the sidebar, and refuses to overwrite newer checkbox edits found in the native Wiki. For later updates, pull native edits back with `./scripts/publish-wiki.ps1 -Import` before editing the source and publishing again. Repository privacy and permissions are unchanged.
-
-The original three roadmaps have been consolidated and expanded into this syllabus. Earlier versions remain in Git history; the old roadmap filenames link to their replacement sections.
+The publishing script checks authentication and avoids overwriting newer Wiki progress.
